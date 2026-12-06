@@ -2,8 +2,11 @@
 
 Welcome to the central submission hub for the Fullstack System Integration Project. 
 
+
 **Developed by:** Yash Raj
+
 **Domain:** Fullstack System Integration (MERN Stack)
+
 **Architecture:** Microservice (Decoupled Frontend & Backend)
 
 This project demonstrates a complete end-to-end data pipeline, bridging a React Single Page Application (SPA) with a Node.js/Express REST API and a cloud-hosted MongoDB database. 
